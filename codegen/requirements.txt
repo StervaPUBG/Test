@@ -1,0 +1,4 @@
+qrcode[pil]
+python-barcode
+reportlab
+Pillow
